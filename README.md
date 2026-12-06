@@ -6,11 +6,11 @@ For the full course platform (Xavier, 54+ courses), see `nextxus-ai-course-hub`.
 
 ## Live
 
-https://keywebco.github.io/nextxus-help-sovereign/
+https://next-xus.net/nextxus-help-sovereign/
 
 ## What's here
 
 - `index.html` — "The NextXus HumanCodex Federation — Full Tour v1" with pillar navigation
 - `.gitlab-ci.yml` — CI configuration
 
-Part of the [NextXus Federation](https://keywebco.github.io).
+Part of the [NextXus Federation](https://next-xus.net/).
